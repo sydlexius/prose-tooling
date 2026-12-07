@@ -61,7 +61,7 @@ jobs:
           python-version: '3.12'
           cache: pip
       - name: Install ruff
-        run: pip install ruff
+        run: pip install "$(grep -E '^ruff==' requirements.txt)"
       - name: ruff
         run: ruff check bin/ tests/
       - name: shellcheck
