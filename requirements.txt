@@ -8,4 +8,5 @@ packaging==26.4
 pluggy==1.7.0
 pytest==9.2.0
 requests==2.34.2
+ruff==0.15.20
 urllib3==2.8.0
