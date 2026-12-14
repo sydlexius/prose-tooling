@@ -86,4 +86,5 @@ make hooks                                                           # install p
 - Land changes via a GitHub squash-merge - GitHub signs the squash commit
   (Verified) and sets the author to the repo owner. NEVER direct-push to `main`.
 - CodeRabbit auto-review is OFF (`.coderabbit.yaml`); it reviews only when the
-  maintainer runs `@coderabbitai review`. Codoki auto-reviews every PR.
+  maintainer runs `@coderabbitai review`. Copilot reviews maintainer PRs when they
+  are opened; triage its comments too.
